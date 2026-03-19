@@ -7,7 +7,10 @@ public class Main {
 		Tablero tablero = new Tablero();
 		 Pieza reyBlanco = new Pieza("Rey", "Blanco");
 	        Pieza torreNegra = new Pieza("Torre", "Negro");
+	        tablero.colocarPieza(4, 0, reyBlanco);
+	        tablero.colocarPieza(0, 9, torreNegra);
 
+	        tablero.mostrarTablero();
 	}
 
 }

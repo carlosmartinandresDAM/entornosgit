@@ -17,8 +17,8 @@ public class Pieza {
 	    public String getColor() {
 	        return color;
 	    }
-	    public String colorPiezas() {
-	        return color;
+	    public String toString() {
+	        return color+""+nombre;
 	    }
 	       
 }
